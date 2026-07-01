@@ -1,0 +1,16 @@
+# Exclude Project6 project (not part of this repo's first commit)
+/Project6/
+
+# Visual Studio
+.vs/
+*.user
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# NuGet
+packages/
+*.nupkg
